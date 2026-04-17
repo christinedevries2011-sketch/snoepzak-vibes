@@ -1,0 +1,156 @@
+[
+  {
+    "id": "hyper",
+    "name_nl": "Hyper!",
+    "name_en": "Hyper!",
+    "tagline_nl": "Jij bent niet te stoppen",
+    "tagline_en": "You can't be stopped",
+    "color_primary": "#FFEE00",
+    "color_secondary": "#FF2D9A",
+    "color_text": "#1A1A1A",
+    "emoji": "⚡",
+    "sound": "zap",
+    "intro_text_nl": "⚡ HYPER MODE ACTIVATED",
+    "intro_text_en": "⚡ HYPER MODE ACTIVATED",
+    "candies": [
+      { "id": "haribo_pasta_basta_zuur_aardbei", "name_nl": "Haribo Pasta Basta Zuur Aardbei", "name_en": "Haribo Sour Strawberry Strips", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Zure kauwstrepen met aardbeiensmaak", "description_en": "Sour chewy strips with strawberry flavour", "jamin_product_url": "https://jamin.nl/product/haribo-pasta-basta-zuur/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-pasta-basta-zuur-aardbei.jpg", "fallback_illustration": "sour_strips" },
+      { "id": "haribo_happy_cola", "name_nl": "Haribo Happy Cola", "name_en": "Haribo Happy Cola", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Cola-flesjes van fruitgum", "description_en": "Fruit gum cola bottle shapes", "jamin_product_url": "https://jamin.nl/product/haribo-happy-cola/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-happy-cola.jpg", "fallback_illustration": "cola_bottles" },
+      { "id": "warheads_sour", "name_nl": "Warheads Sour Candy", "name_en": "Warheads Sour Candy", "brand": "Warheads", "type": "verpakt", "description_nl": "Extreem zure zuurtjes", "description_en": "Extremely sour hard candy", "jamin_product_url": "https://jamin.nl/product/warheads-sour-candy/", "image_url": "https://jamin.nl/wp-content/uploads/warheads-sour-candy.jpg", "fallback_illustration": "sour_bombs" },
+      { "id": "trolli_zure_worms", "name_nl": "Trolli Zure Worms", "name_en": "Trolli Sour Worms", "brand": "Trolli", "type": "schepsnoep", "description_nl": "Zure wormgummies", "description_en": "Sour gummy worms", "jamin_product_url": "https://jamin.nl/product/trolli-zure-worms/", "image_url": "https://jamin.nl/wp-content/uploads/trolli-zure-worms.jpg", "fallback_illustration": "gummy_worms" },
+      { "id": "haribo_kikkers", "name_nl": "Haribo Kikkers", "name_en": "Haribo Frogs", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Groene kikker fruitgums", "description_en": "Green frog-shaped fruit gums", "jamin_product_url": "https://jamin.nl/product/haribo-kikkers/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-kikkers.jpg", "fallback_illustration": "gummy_frogs" },
+      { "id": "red_band_tum_tum", "name_nl": "Red Band Tum Tum", "name_en": "Red Band Tum Tum", "brand": "Red Band", "type": "schepsnoep", "description_nl": "Fruitige kauwgom bolletjes", "description_en": "Fruity chewing gum balls", "jamin_product_url": "https://jamin.nl/product/red-band-tum-tum/", "image_url": "https://jamin.nl/wp-content/uploads/red-band-tum-tum.jpg", "fallback_illustration": "gum_balls" }
+    ]
+  },
+  {
+    "id": "chill",
+    "name_nl": "Chill Vibes",
+    "name_en": "Chill Vibes",
+    "tagline_nl": "Lekker rustig aan doen",
+    "tagline_en": "Taking it nice and easy",
+    "color_primary": "#C9B8E8",
+    "color_secondary": "#9B7FD4",
+    "color_text": "#2D1B69",
+    "emoji": "😌",
+    "sound": "chime",
+    "intro_text_nl": "😌 CHILL MODE ACTIVATED",
+    "intro_text_en": "😌 CHILL MODE ACTIVATED",
+    "candies": [
+      { "id": "haribo_goudbeertjes", "name_nl": "Haribo Goudbeertjes", "name_en": "Haribo Gold Bears", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Zachte goudkleurige beertjes", "description_en": "Soft golden gummy bears", "jamin_product_url": "https://jamin.nl/product/haribo-goudbeertjes/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-goudbeertjes.jpg", "fallback_illustration": "gummy_bears" },
+      { "id": "bassetts_winegums", "name_nl": "Bassett's Winegums", "name_en": "Bassett's Wine Gums", "brand": "Bassett's", "type": "schepsnoep", "description_nl": "Klassieke Engelse winegums", "description_en": "Classic British wine gums", "jamin_product_url": "https://jamin.nl/product/bassetts-winegums/", "image_url": "https://jamin.nl/wp-content/uploads/bassetts-winegums.jpg", "fallback_illustration": "wine_gums" },
+      { "id": "haribo_perziken", "name_nl": "Haribo Perziken", "name_en": "Haribo Peaches", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Zachte perzikgummies", "description_en": "Soft peach-shaped gummies", "jamin_product_url": "https://jamin.nl/product/haribo-perziken/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-perziken.jpg", "fallback_illustration": "gummy_peaches" },
+      { "id": "venco_katjes", "name_nl": "Venco Katjes", "name_en": "Venco Liquorice Cats", "brand": "Venco", "type": "schepsnoep", "description_nl": "Zachte zoete drop", "description_en": "Soft sweet liquorice", "jamin_product_url": "https://jamin.nl/product/venco-katjes/", "image_url": "https://jamin.nl/wp-content/uploads/venco-katjes.jpg", "fallback_illustration": "liquorice_cats" },
+      { "id": "katja_biggetjes", "name_nl": "Katja Biggetjes", "name_en": "Katja Piglets", "brand": "Katja", "type": "verpakt", "description_nl": "Zachte roze spekken", "description_en": "Soft pink marshmallow piglets", "jamin_product_url": "https://jamin.nl/product/katja-biggetjes/", "image_url": "https://jamin.nl/wp-content/uploads/katja-biggetjes.jpg", "fallback_illustration": "marshmallow_pigs" },
+      { "id": "fruitella_summer_fruits", "name_nl": "Fruit-tella Summer Fruits", "name_en": "Fruit-tella Summer Fruits", "brand": "Fruit-tella", "type": "verpakt", "description_nl": "Zachte fruitige kauwsnoepjes", "description_en": "Soft fruity chew sweets", "jamin_product_url": "https://jamin.nl/product/fruittella-summer-fruits/", "image_url": "https://jamin.nl/wp-content/uploads/fruittella-summer-fruits.jpg", "fallback_illustration": "fruit_chews" }
+    ]
+  },
+  {
+    "id": "happy",
+    "name_nl": "Happy!",
+    "name_en": "Happy!",
+    "tagline_nl": "Alles is geweldig vandaag",
+    "tagline_en": "Everything is amazing today",
+    "color_primary": "#FFD700",
+    "color_secondary": "#FF8C00",
+    "color_text": "#3D2000",
+    "emoji": "☀️",
+    "sound": "sunshine",
+    "intro_text_nl": "☀️ HAPPY MODE ACTIVATED",
+    "intro_text_en": "☀️ HAPPY MODE ACTIVATED",
+    "candies": [
+      { "id": "haribo_kersen", "name_nl": "Haribo Kersen", "name_en": "Haribo Cherries", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Rode kersenvormige fruitgums", "description_en": "Red cherry-shaped fruit gums", "jamin_product_url": "https://jamin.nl/product/haribo-kersen/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-kersen.jpg", "fallback_illustration": "gummy_cherries" },
+      { "id": "katja_zoo_mix", "name_nl": "Katja Zoo Mix", "name_en": "Katja Zoo Mix", "brand": "Katja", "type": "verpakt", "description_nl": "Mix van dierenvormige snoepjes", "description_en": "Mix of animal-shaped sweets", "jamin_product_url": "https://jamin.nl/product/katja-zoo-mix/", "image_url": "https://jamin.nl/wp-content/uploads/katja-zoo-mix.jpg", "fallback_illustration": "animal_mix" },
+      { "id": "haribo_schuim_aardbeien", "name_nl": "Haribo Schuim Aardbeien", "name_en": "Haribo Foam Strawberries", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Zachte aardbei-schuimsnoepjes", "description_en": "Soft strawberry foam sweets", "jamin_product_url": "https://jamin.nl/product/haribo-schuim-aardbeien/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-schuim-aardbeien.jpg", "fallback_illustration": "foam_strawberries" },
+      { "id": "red_band_winegum_smiles", "name_nl": "Red Band Winegum Smiles", "name_en": "Red Band Wine Gum Smiles", "brand": "Red Band", "type": "verpakt", "description_nl": "Kleurrijke winegums", "description_en": "Colourful wine gums", "jamin_product_url": "https://jamin.nl/product/red-band-winegum-smiles/", "image_url": "https://jamin.nl/wp-content/uploads/red-band-winegum-smiles.jpg", "fallback_illustration": "wine_gums" },
+      { "id": "haribo_liefdesharten", "name_nl": "Haribo Liefdesharten", "name_en": "Haribo Love Hearts", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Roze en rode fruitgum hartjes", "description_en": "Pink and red fruit gum hearts", "jamin_product_url": "https://jamin.nl/product/haribo-liefdesharten/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-liefdesharten.jpg", "fallback_illustration": "gummy_hearts" },
+      { "id": "napoleon_fruit_mix_kogels", "name_nl": "Napoleon Fruit Mix Kogels", "name_en": "Napoleon Fruit Mix Balls", "brand": "Napoleon", "type": "schepsnoep", "description_nl": "Kleurrijke harde snoepballen", "description_en": "Colourful hard candy balls", "jamin_product_url": "https://jamin.nl/product/napoleon-fruit-mix/", "image_url": "https://jamin.nl/wp-content/uploads/napoleon-fruit-mix.jpg", "fallback_illustration": "hard_candy_balls" }
+    ]
+  },
+  {
+    "id": "avontuurlijk",
+    "name_nl": "Avontuurlijk",
+    "name_en": "Adventurous",
+    "tagline_nl": "Geef mij iets spannends",
+    "tagline_en": "Give me something exciting",
+    "color_primary": "#FF6B35",
+    "color_secondary": "#CC2200",
+    "color_text": "#FFFFFF",
+    "emoji": "🌶️",
+    "sound": "adventure",
+    "intro_text_nl": "🌶️ AVONTUUR MODUS ACTIEF",
+    "intro_text_en": "🌶️ ADVENTURE MODE ACTIVATED",
+    "candies": [
+      { "id": "warheads_extreme_sour", "name_nl": "Warheads Extreme Sour", "name_en": "Warheads Extreme Sour", "brand": "Warheads", "type": "verpakt", "description_nl": "Extreem zure zuurtjes — durf je?", "description_en": "Extremely sour candy — dare you?", "jamin_product_url": "https://jamin.nl/product/warheads-extreme-sour/", "image_url": "https://jamin.nl/wp-content/uploads/warheads-extreme-sour.jpg", "fallback_illustration": "sour_bombs" },
+      { "id": "toxic_waste", "name_nl": "Toxic Waste Sour Candy", "name_en": "Toxic Waste Sour Candy", "brand": "Toxic Waste", "type": "verpakt", "description_nl": "Ongelooflijk zuur snoep", "description_en": "Unbelievably sour candy", "jamin_product_url": "https://jamin.nl/product/toxic-waste/", "image_url": "https://jamin.nl/wp-content/uploads/toxic-waste.jpg", "fallback_illustration": "sour_bombs" },
+      { "id": "haribo_pasta_basta_cola", "name_nl": "Haribo Pasta Basta Cola", "name_en": "Haribo Sour Cola Strips", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Zure cola-kauwstrepen", "description_en": "Sour cola chew strips", "jamin_product_url": "https://jamin.nl/product/haribo-pasta-basta-cola/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-pasta-basta-cola.jpg", "fallback_illustration": "sour_strips" },
+      { "id": "haribo_krokodillen", "name_nl": "Haribo Krokodillen", "name_en": "Haribo Crocodiles", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Groene krokodil-fruitgums", "description_en": "Green crocodile fruit gums", "jamin_product_url": "https://jamin.nl/product/haribo-krokodillen/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-krokodillen.jpg", "fallback_illustration": "gummy_crocodiles" },
+      { "id": "venco_dubbel_zout", "name_nl": "Venco Dubbel Zout", "name_en": "Venco Double Salt", "brand": "Venco", "type": "schepsnoep", "description_nl": "Dubbel-zout zoute drop", "description_en": "Double salted liquorice", "jamin_product_url": "https://jamin.nl/product/venco-dubbel-zout/", "image_url": "https://jamin.nl/wp-content/uploads/venco-dubbel-zout.jpg", "fallback_illustration": "liquorice" },
+      { "id": "frisia_zure_cherry_cola", "name_nl": "Frisia Zure Cherry Cola Flesjes", "name_en": "Frisia Sour Cherry Cola Bottles", "brand": "Frisia", "type": "schepsnoep", "description_nl": "Zure kersencola-flesjes", "description_en": "Sour cherry cola bottle sweets", "jamin_product_url": "https://jamin.nl/product/frisia-zure-cherry-cola/", "image_url": "https://jamin.nl/wp-content/uploads/frisia-zure-cherry-cola.jpg", "fallback_illustration": "cola_bottles" }
+    ]
+  },
+  {
+    "id": "knuffeldag",
+    "name_nl": "Knuffeldag",
+    "name_en": "Comfort Day",
+    "tagline_nl": "Even lekker troosten",
+    "tagline_en": "A little comfort goes a long way",
+    "color_primary": "#E8A0BF",
+    "color_secondary": "#C2185B",
+    "color_text": "#4A0020",
+    "emoji": "🫶",
+    "sound": "soft_hug",
+    "intro_text_nl": "🫶 KNUFFELDAG MODUS ACTIEF",
+    "intro_text_en": "🫶 COMFORT MODE ACTIVATED",
+    "candies": [
+      { "id": "haribo_ruitspek", "name_nl": "Haribo Ruitspek", "name_en": "Haribo Marshmallow Diamonds", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Zachte ruitmarshmallows", "description_en": "Soft diamond-shaped marshmallows", "jamin_product_url": "https://jamin.nl/product/haribo-ruitspek/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-ruitspek.jpg", "fallback_illustration": "marshmallows" },
+      { "id": "katja_biggetjes_knuffel", "name_nl": "Katja Biggetjes", "name_en": "Katja Piglets", "brand": "Katja", "type": "verpakt", "description_nl": "Roze zachte spekken", "description_en": "Soft pink marshmallow piglets", "jamin_product_url": "https://jamin.nl/product/katja-biggetjes/", "image_url": "https://jamin.nl/wp-content/uploads/katja-biggetjes.jpg", "fallback_illustration": "marshmallow_pigs" },
+      { "id": "haribo_liefdesharten_knuffel", "name_nl": "Haribo Liefdesharten", "name_en": "Haribo Love Hearts", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Zachte hartjesgummies", "description_en": "Soft heart-shaped gummies", "jamin_product_url": "https://jamin.nl/product/haribo-liefdesharten/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-liefdesharten.jpg", "fallback_illustration": "gummy_hearts" },
+      { "id": "fruitella_summer_knuffel", "name_nl": "Fruit-tella Summer Fruits", "name_en": "Fruit-tella Summer Fruits", "brand": "Fruit-tella", "type": "verpakt", "description_nl": "Zachte fruitige kauwsnoepjes", "description_en": "Soft fruity chew sweets", "jamin_product_url": "https://jamin.nl/product/fruittella-summer-fruits/", "image_url": "https://jamin.nl/wp-content/uploads/fruittella-summer-fruits.jpg", "fallback_illustration": "fruit_chews" },
+      { "id": "haribo_schuim_aardbeien_knuffel", "name_nl": "Haribo Schuim Aardbeien", "name_en": "Haribo Foam Strawberries", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Pluizige aardbei-schuimpjes", "description_en": "Fluffy strawberry foam sweets", "jamin_product_url": "https://jamin.nl/product/haribo-schuim-aardbeien/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-schuim-aardbeien.jpg", "fallback_illustration": "foam_strawberries" },
+      { "id": "bassetts_winegums_knuffel", "name_nl": "Bassett's Winegums", "name_en": "Bassett's Wine Gums", "brand": "Bassett's", "type": "schepsnoep", "description_nl": "Zachte klassieke winegums", "description_en": "Soft classic wine gums", "jamin_product_url": "https://jamin.nl/product/bassetts-winegums/", "image_url": "https://jamin.nl/wp-content/uploads/bassetts-winegums.jpg", "fallback_illustration": "wine_gums" }
+    ]
+  },
+  {
+    "id": "party",
+    "name_nl": "Party Time!",
+    "name_en": "Party Time!",
+    "tagline_nl": "Het feest kan beginnen",
+    "tagline_en": "Let the party begin",
+    "color_primary": "#FF2D9A",
+    "color_secondary": "#7B00FF",
+    "color_text": "#FFFFFF",
+    "emoji": "🎉",
+    "sound": "party",
+    "intro_text_nl": "🎉 PARTY MODE ACTIVATED",
+    "intro_text_en": "🎉 PARTY MODE ACTIVATED",
+    "candies": [
+      { "id": "haribo_starmix", "name_nl": "Haribo Starmix", "name_en": "Haribo Starmix", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Mix van gummies en marshmallows", "description_en": "Mix of gummies and marshmallows", "jamin_product_url": "https://jamin.nl/product/haribo-starmix/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-starmix.jpg", "fallback_illustration": "candy_mix" },
+      { "id": "trolli_dracula_tanden", "name_nl": "Trolli Dracula Tanden", "name_en": "Trolli Dracula Teeth", "brand": "Trolli", "type": "schepsnoep", "description_nl": "Grappige gebitsvormige gummies", "description_en": "Funny teeth-shaped gummies", "jamin_product_url": "https://jamin.nl/product/trolli-dracula-tanden/", "image_url": "https://jamin.nl/wp-content/uploads/trolli-dracula-tanden.jpg", "fallback_illustration": "gummy_teeth" },
+      { "id": "haribo_happy_cola_party", "name_nl": "Haribo Happy Cola", "name_en": "Haribo Happy Cola", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Cola-flesjes van fruitgum", "description_en": "Fruit gum cola bottle shapes", "jamin_product_url": "https://jamin.nl/product/haribo-happy-cola/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-happy-cola.jpg", "fallback_illustration": "cola_bottles" },
+      { "id": "napoleon_fruit_mix_party", "name_nl": "Napoleon Fruit Mix Kogels", "name_en": "Napoleon Fruit Mix Balls", "brand": "Napoleon", "type": "schepsnoep", "description_nl": "Kleurrijke harde snoepballen", "description_en": "Colourful hard candy balls", "jamin_product_url": "https://jamin.nl/product/napoleon-fruit-mix/", "image_url": "https://jamin.nl/wp-content/uploads/napoleon-fruit-mix.jpg", "fallback_illustration": "hard_candy_balls" },
+      { "id": "katja_zoo_mix_party", "name_nl": "Katja Zoo Mix", "name_en": "Katja Zoo Mix", "brand": "Katja", "type": "verpakt", "description_nl": "Feestelijke dierenmix", "description_en": "Festive animal candy mix", "jamin_product_url": "https://jamin.nl/product/katja-zoo-mix/", "image_url": "https://jamin.nl/wp-content/uploads/katja-zoo-mix.jpg", "fallback_illustration": "animal_mix" },
+      { "id": "haribo_pinguins", "name_nl": "Haribo Pinguins", "name_en": "Haribo Penguins", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Schattige pinguïnvormige gummies", "description_en": "Cute penguin-shaped gummies", "jamin_product_url": "https://jamin.nl/product/haribo-pinguins/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-pinguins.jpg", "fallback_illustration": "gummy_penguins" }
+    ]
+  },
+  {
+    "id": "dromerig",
+    "name_nl": "Dromerig",
+    "name_en": "Dreamy",
+    "tagline_nl": "Zachte lieve zoetjes",
+    "tagline_en": "Soft sweet little treats",
+    "color_primary": "#D4A8E1",
+    "color_secondary": "#8B4DB8",
+    "color_text": "#2D0052",
+    "emoji": "🌸",
+    "sound": "dream",
+    "intro_text_nl": "🌸 DROOMWERELD BETREDEN",
+    "intro_text_en": "🌸 DREAMWORLD ENTERED",
+    "candies": [
+      { "id": "haribo_liefdesharten_dromerig", "name_nl": "Haribo Liefdesharten", "name_en": "Haribo Love Hearts", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Zachte roze hartjesgummies", "description_en": "Soft pink heart-shaped gummies", "jamin_product_url": "https://jamin.nl/product/haribo-liefdesharten/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-liefdesharten.jpg", "fallback_illustration": "gummy_hearts" },
+      { "id": "haribo_perziken_dromerig", "name_nl": "Haribo Perziken", "name_en": "Haribo Peaches", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Zachte perzik-fruitgums", "description_en": "Soft peach-shaped gummies", "jamin_product_url": "https://jamin.nl/product/haribo-perziken/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-perziken.jpg", "fallback_illustration": "gummy_peaches" },
+      { "id": "haribo_schuim_aardbeien_dromerig", "name_nl": "Haribo Schuim Aardbeien", "name_en": "Haribo Foam Strawberries", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Roze aardbei-schuimpjes", "description_en": "Pink strawberry foam sweets", "jamin_product_url": "https://jamin.nl/product/haribo-schuim-aardbeien/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-schuim-aardbeien.jpg", "fallback_illustration": "foam_strawberries" },
+      { "id": "haribo_ruitspek_dromerig", "name_nl": "Haribo Ruitspek", "name_en": "Haribo Marshmallow Diamonds", "brand": "Haribo", "type": "schepsnoep", "description_nl": "Zacht roze marshmallow-ruitjes", "description_en": "Soft pink diamond marshmallows", "jamin_product_url": "https://jamin.nl/product/haribo-ruitspek/", "image_url": "https://jamin.nl/wp-content/uploads/haribo-ruitspek.jpg", "fallback_illustration": "marshmallows" },
+      { "id": "red_band_winegum_smiles_dromerig", "name_nl": "Red Band Winegum Smiles", "name_en": "Red Band Wine Gum Smiles", "brand": "Red Band", "type": "verpakt", "description_nl": "Kleurrijke hartvormige winegums", "description_en": "Colourful heart-shaped wine gums", "jamin_product_url": "https://jamin.nl/product/red-band-winegum-smiles/", "image_url": "https://jamin.nl/wp-content/uploads/red-band-winegum-smiles.jpg", "fallback_illustration": "wine_gums" },
+      { "id": "fruitella_summer_dromerig", "name_nl": "Fruit-tella Summer Fruits", "name_en": "Fruit-tella Summer Fruits", "brand": "Fruit-tella", "type": "verpakt", "description_nl": "Zachte roze fruitgums", "description_en": "Soft pink fruit chews", "jamin_product_url": "https://jamin.nl/product/fruittella-summer-fruits/", "image_url": "https://jamin.nl/wp-content/uploads/fruittella-summer-fruits.jpg", "fallback_illustration": "fruit_chews" }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Snoepzak Vibes",
+    "slug": "snoepzak-vibes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "snoepzak",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#FF2D9A"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.snoepzakvibes.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FF2D9A"
+      },
+      "package": "com.snoepzakvibes.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-av",
+        {
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
